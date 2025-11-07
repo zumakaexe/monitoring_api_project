@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Monitoring Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            margin: 2rem;
+            background: #0f172a;
+            color: #e5e7eb;
+        }
+        h1 {
+            margin-bottom: 1rem;
+        }
+        .card {
+            background: #111827;
+            border-radius: 1rem;
+            padding: 1.5rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+        }
+        canvas {
+            max-width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <h1>Monitoring dashboard</h1>
+    <p>Laatste systeemmetingen van on-prem pc's en servers(CPU, geheugen, schijf).</p>
+
+    <div class="card">
+        <canvas id="metricsChart"></canvas>
+    </div>
+
+    <script>
+        const labels = {{ labels | tojson }};
+        const cpuData = {{ cpu | tojson }};
+        const memData = {{ mem | tojson }};
+        const diskData = {{ disk | tojson }};
+
+        const ctx = document.getElementById('metricsChart').getContext('2d');
+        const chart = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [
+                    {
+                        label: 'CPU %',
+                        data: cpuData,
+                        borderWidth: 2,
+                        borderColor: 'rgba(239, 68, 68, 1)',
+                        backgroundColor: 'rgba(239, 68, 68, 0.2)',
+                        tension: 0.3,
+                    },
+                    {
+                        label: 'Geheugen %',
+                        data: memData,
+                        borderWidth: 2,
+                        borderColor: 'rgba(59, 130, 246, 1)',
+                        backgroundColor: 'rgba(59, 130, 246, 0.2)',
+                        tension: 0.3,
+                    },
+                    {
+                        label: 'Schijf %',
+                        data: diskData,
+                        borderWidth: 2,
+                        borderColor: 'rgba(34, 197, 94, 1)',
+                        backgroundColor: 'rgba(34, 197, 94, 0.2)',
+                        tension: 0.3,
+                    },
+                ]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 100,
+                        ticks: {
+                            color: '#9ca3af'
+                        }
+                    },
+                    x: {
+                        ticks: {
+                            color: '#9ca3af'
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        labels: {
+                            color: '#e5e7eb'
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

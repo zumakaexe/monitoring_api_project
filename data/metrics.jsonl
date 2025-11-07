@@ -1,0 +1,11 @@
+{"host": "linux-server-1", "cpu_usage": 42.5, "mem_usage": 70.0, "disk_usage": 80.1, "timestamp": "2025-11-05T11:08:03.772732Z", "source": "onprem"}
+{"host": "test-client", "cpu_usage": 10.0, "mem_usage": 20.0, "disk_usage": 30.0, "timestamp": "2025-11-05T11:12:45.802431Z", "source": "onprem"}
+{"host": "linux-server-1", "cpu_usage": 42.5, "mem_usage": 70.0, "disk_usage": 80.1, "timestamp": "2025-11-06T13:15:39.374516Z", "source": "onprem"}
+{"host": "linux-server-1", "cpu_usage": 30.0, "mem_usage": 60.0, "disk_usage": 70.0, "timestamp": "2025-11-06T18:14:21.756951Z", "source": "onprem"}
+{"host": "linux-server-1", "cpu_usage": 50.0, "mem_usage": 65.0, "disk_usage": 75.0, "timestamp": "2025-11-06T18:15:33.494450Z", "source": "onprem"}
+{"host": "linux-server-1", "cpu_usage": 70.0, "mem_usage": 80.0, "disk_usage": 90.0, "timestamp": "2025-11-06T18:15:40.596680Z", "source": "onprem"}
+{"host": "student-vm-ubuntu22", "cpu_usage": 0.0, "mem_usage": 35.2, "disk_usage": 45.6, "timestamp": "2025-11-06T19:46:59.556662Z", "source": "onprem"}
+{"host": "student-vm-ubuntu22", "cpu_usage": 0.0, "mem_usage": 35.2, "disk_usage": 45.6, "timestamp": "2025-11-06T19:49:31.308625Z", "source": "onprem"}
+{"host": "student-vm-ubuntu22", "cpu_usage": 0.0, "mem_usage": 34.6, "disk_usage": 45.6, "timestamp": "2025-11-06T20:55:18.640435Z", "source": "onprem"}
+{"host": "test-host", "cpu_usage": 42.5, "mem_usage": 70.0, "disk_usage": 80.1, "timestamp": "2025-11-06T21:16:16.296024Z", "source": "onprem"}
+{"host": "student-vm-ubuntu22", "cpu_usage": 9.0, "mem_usage": 33.4, "disk_usage": 45.6, "timestamp": "2025-11-06T23:00:03.071137Z", "source": "onprem"}

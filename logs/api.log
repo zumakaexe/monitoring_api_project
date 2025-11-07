@@ -1,0 +1,127 @@
+2025-11-05 11:49:23,694 [WARNING]  * Debugger is active!
+2025-11-05 11:49:23,696 [INFO]  * Debugger PIN: 496-422-500
+2025-11-05 11:54:19,044 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.125.5:5000
+2025-11-05 11:54:19,044 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-05 11:54:19,045 [INFO]  * Restarting with stat
+2025-11-05 11:54:19,194 [WARNING]  * Debugger is active!
+2025-11-05 11:54:19,196 [INFO]  * Debugger PIN: 124-512-245
+2025-11-05 11:55:07,329 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.125.5:5000
+2025-11-05 11:55:07,330 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-05 11:55:07,330 [INFO]  * Restarting with stat
+2025-11-05 11:55:07,483 [WARNING]  * Debugger is active!
+2025-11-05 11:55:07,485 [INFO]  * Debugger PIN: 124-512-245
+2025-11-05 11:56:03,198 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.125.5:5000
+2025-11-05 11:56:03,199 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-05 11:56:03,199 [INFO]  * Restarting with stat
+2025-11-05 11:56:03,348 [WARNING]  * Debugger is active!
+2025-11-05 11:56:03,350 [INFO]  * Debugger PIN: 124-512-245
+2025-11-05 11:57:13,212 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.125.5:5000
+2025-11-05 11:57:13,212 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-05 11:57:13,212 [INFO]  * Restarting with stat
+2025-11-05 11:57:13,361 [WARNING]  * Debugger is active!
+2025-11-05 11:57:13,363 [INFO]  * Debugger PIN: 124-512-245
+2025-11-05 11:58:18,007 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.125.5:5000
+2025-11-05 11:58:18,007 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-05 11:58:18,008 [INFO]  * Restarting with stat
+2025-11-05 11:58:18,161 [WARNING]  * Debugger is active!
+2025-11-05 11:58:18,163 [INFO]  * Debugger PIN: 124-512-245
+2025-11-05 11:59:14,957 [INFO] Health check called from 127.0.0.1
+2025-11-05 11:59:14,957 [INFO] 127.0.0.1 - - [05/Nov/2025 11:59:14] "GET /api/v1/health HTTP/1.1" 200 -
+2025-11-05 12:08:03,772 [INFO] POST /api/v1/metrics from 127.0.0.1 headers={'Host': 'localhost:5000', 'User-Agent': 'curl/8.5.0', 'Accept': '*/*', 'Content-Type': 'application/json', 'X-Api-Key': 'CHANGE_ME_DEV_ONLY', 'Content-Length': '104'}
+2025-11-05 12:08:03,772 [INFO] Metric received: Metric(host='linux-server-1', cpu_usage=42.5, mem_usage=70.0, disk_usage=80.1, timestamp=datetime.datetime(2025, 11, 5, 11, 8, 3, 772732), source='onprem')
+2025-11-05 12:08:03,773 [INFO] 127.0.0.1 - - [05/Nov/2025 12:08:03] "[35m[1mPOST /api/v1/metrics HTTP/1.1[0m" 201 -
+2025-11-05 12:08:13,814 [INFO] 127.0.0.1 - - [05/Nov/2025 12:08:13] "[33mGET / HTTP/1.1[0m" 404 -
+2025-11-05 12:08:13,949 [INFO] 127.0.0.1 - - [05/Nov/2025 12:08:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-05 12:12:05,334 [INFO]  * Detected change in '/home/student/monitoring_api/tests/test_api.py', reloading
+2025-11-05 12:12:05,366 [INFO]  * Restarting with stat
+2025-11-05 12:12:05,518 [WARNING]  * Debugger is active!
+2025-11-05 12:12:05,520 [INFO]  * Debugger PIN: 124-512-245
+2025-11-05 12:12:45,801 [INFO] Health check called from 127.0.0.1
+2025-11-05 12:12:45,802 [INFO] POST /api/v1/metrics from 127.0.0.1 headers={'User-Agent': 'Werkzeug/3.1.3', 'Host': 'localhost', 'Content-Type': 'application/json', 'Content-Length': '81', 'X-Api-Key': 'CHANGE_ME_DEV_ONLY'}
+2025-11-05 12:12:45,802 [INFO] Metric received: Metric(host='test-client', cpu_usage=10.0, mem_usage=20.0, disk_usage=30.0, timestamp=datetime.datetime(2025, 11, 5, 11, 12, 45, 802431), source='onprem')
+2025-11-05 12:12:45,803 [INFO] POST /api/v1/metrics from 127.0.0.1 headers={'User-Agent': 'Werkzeug/3.1.3', 'Host': 'localhost', 'Content-Type': 'application/json', 'Content-Length': '81'}
+2025-11-05 12:12:45,803 [WARNING] Unauthorized request from 127.0.0.1
+2025-11-06 13:59:43,087 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.125.5:5000
+2025-11-06 13:59:43,088 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-06 13:59:43,091 [INFO]  * Restarting with stat
+2025-11-06 13:59:43,264 [WARNING]  * Debugger is active!
+2025-11-06 13:59:43,279 [INFO]  * Debugger PIN: 133-735-591
+2025-11-06 14:06:46,955 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.125.5:5000
+2025-11-06 14:06:46,956 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-06 14:06:46,956 [INFO]  * Restarting with stat
+2025-11-06 14:06:47,128 [WARNING]  * Debugger is active!
+2025-11-06 14:06:47,130 [INFO]  * Debugger PIN: 106-670-326
+2025-11-06 14:15:25,380 [INFO] Health check called from 127.0.0.1
+2025-11-06 14:15:25,380 [INFO] 127.0.0.1 - - [06/Nov/2025 14:15:25] "GET /api/v1/health HTTP/1.1" 200 -
+2025-11-06 14:15:39,373 [INFO] POST /api/v1/metrics from 127.0.0.1 headers={'Host': 'localhost:5000', 'User-Agent': 'curl/8.5.0', 'Accept': '*/*', 'Content-Type': 'application/json', 'X-Api-Key': 'super-secret-dev-key', 'Content-Length': '104'}
+2025-11-06 14:15:39,374 [INFO] Metric received: Metric(host='linux-server-1', cpu_usage=42.5, mem_usage=70.0, disk_usage=80.1, timestamp=datetime.datetime(2025, 11, 6, 13, 15, 39, 374516), source='onprem')
+2025-11-06 14:15:39,507 [INFO] 127.0.0.1 - - [06/Nov/2025 14:15:39] "[35m[1mPOST /api/v1/metrics HTTP/1.1[0m" 201 -
+2025-11-06 19:14:06,835 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.125.5:5000
+2025-11-06 19:14:06,835 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-06 19:14:06,836 [INFO]  * Restarting with stat
+2025-11-06 19:14:07,010 [WARNING]  * Debugger is active!
+2025-11-06 19:14:07,012 [INFO]  * Debugger PIN: 137-211-828
+2025-11-06 19:14:21,756 [INFO] POST /api/v1/metrics from 127.0.0.1 headers={'Host': 'localhost:5000', 'User-Agent': 'curl/8.5.0', 'Accept': '*/*', 'Content-Type': 'application/json', 'X-Api-Key': 'super-secret-dev-key', 'Content-Length': '104'}
+2025-11-06 19:14:21,756 [INFO] Metric received: Metric(host='linux-server-1', cpu_usage=30.0, mem_usage=60.0, disk_usage=70.0, timestamp=datetime.datetime(2025, 11, 6, 18, 14, 21, 756951), source='onprem')
+2025-11-06 19:14:21,763 [INFO] 127.0.0.1 - - [06/Nov/2025 19:14:21] "[35m[1mPOST /api/v1/metrics HTTP/1.1[0m" 201 -
+2025-11-06 19:15:33,494 [INFO] POST /api/v1/metrics from 127.0.0.1 headers={'Host': 'localhost:5000', 'User-Agent': 'curl/8.5.0', 'Accept': '*/*', 'Content-Type': 'application/json', 'X-Api-Key': 'super-secret-dev-key', 'Content-Length': '104'}
+2025-11-06 19:15:33,494 [INFO] Metric received: Metric(host='linux-server-1', cpu_usage=50.0, mem_usage=65.0, disk_usage=75.0, timestamp=datetime.datetime(2025, 11, 6, 18, 15, 33, 494450), source='onprem')
+2025-11-06 19:15:33,496 [INFO] 127.0.0.1 - - [06/Nov/2025 19:15:33] "[35m[1mPOST /api/v1/metrics HTTP/1.1[0m" 201 -
+2025-11-06 19:15:40,596 [INFO] POST /api/v1/metrics from 127.0.0.1 headers={'Host': 'localhost:5000', 'User-Agent': 'curl/8.5.0', 'Accept': '*/*', 'Content-Type': 'application/json', 'X-Api-Key': 'super-secret-dev-key', 'Content-Length': '104'}
+2025-11-06 19:15:40,596 [INFO] Metric received: Metric(host='linux-server-1', cpu_usage=70.0, mem_usage=80.0, disk_usage=90.0, timestamp=datetime.datetime(2025, 11, 6, 18, 15, 40, 596680), source='onprem')
+2025-11-06 19:15:40,601 [INFO] 127.0.0.1 - - [06/Nov/2025 19:15:40] "[35m[1mPOST /api/v1/metrics HTTP/1.1[0m" 201 -
+2025-11-06 20:41:14,351 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.125.5:5000
+2025-11-06 20:41:14,351 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-06 20:41:14,352 [INFO]  * Restarting with stat
+2025-11-06 20:41:14,527 [WARNING]  * Debugger is active!
+2025-11-06 20:41:14,529 [INFO]  * Debugger PIN: 137-211-828
+2025-11-06 20:46:59,555 [INFO] POST /api/v1/metrics from 192.168.125.143 headers={'Host': '192.168.125.5:5000', 'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'X-Api-Key': 'super-secret-dev-key', 'Content-Length': '108'}
+2025-11-06 20:46:59,556 [INFO] Metric received: Metric(host='student-vm-ubuntu22', cpu_usage=0.0, mem_usage=35.2, disk_usage=45.6, timestamp=datetime.datetime(2025, 11, 6, 19, 46, 59, 556662), source='onprem')
+2025-11-06 20:46:59,561 [INFO] 192.168.125.143 - - [06/Nov/2025 20:46:59] "[35m[1mPOST /api/v1/metrics HTTP/1.1[0m" 201 -
+2025-11-06 20:49:31,308 [INFO] POST /api/v1/metrics from 192.168.125.143 headers={'Host': '192.168.125.5:5000', 'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'X-Api-Key': 'super-secret-dev-key', 'Content-Length': '108'}
+2025-11-06 20:49:31,308 [INFO] Metric received: Metric(host='student-vm-ubuntu22', cpu_usage=0.0, mem_usage=35.2, disk_usage=45.6, timestamp=datetime.datetime(2025, 11, 6, 19, 49, 31, 308625), source='onprem')
+2025-11-06 20:49:31,313 [INFO] 192.168.125.143 - - [06/Nov/2025 20:49:31] "[35m[1mPOST /api/v1/metrics HTTP/1.1[0m" 201 -
+2025-11-06 21:55:18,639 [INFO] POST /api/v1/metrics from 192.168.125.143 headers={'Host': '192.168.125.5:5000', 'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'X-Api-Key': 'super-secret-dev-key', 'Content-Length': '108'}
+2025-11-06 21:55:18,640 [INFO] Metric received: Metric(host='student-vm-ubuntu22', cpu_usage=0.0, mem_usage=34.6, disk_usage=45.6, timestamp=datetime.datetime(2025, 11, 6, 20, 55, 18, 640435), source='onprem')
+2025-11-06 21:55:18,648 [INFO] 192.168.125.143 - - [06/Nov/2025 21:55:18] "[35m[1mPOST /api/v1/metrics HTTP/1.1[0m" 201 -
+2025-11-06 22:16:08,922 [INFO]  * Detected change in '/home/student/monitoring_api/tests/test_api.py', reloading
+2025-11-06 22:16:08,958 [INFO]  * Restarting with stat
+2025-11-06 22:16:09,127 [WARNING]  * Debugger is active!
+2025-11-06 22:16:09,129 [INFO]  * Debugger PIN: 137-211-828
+2025-11-06 22:16:16,294 [INFO] Health check called from 127.0.0.1
+2025-11-06 22:16:16,295 [INFO] POST /api/v1/metrics from 127.0.0.1 headers={'User-Agent': 'Werkzeug/3.1.3', 'Host': 'localhost', 'Content-Type': 'application/json', 'Content-Length': '40', 'X-Api-Key': 'super-secret-dev-key'}
+2025-11-06 22:16:16,295 [WARNING] Missing fields ['mem_usage', 'disk_usage'] from 127.0.0.1 payload={'host': 'test-host', 'cpu_usage': 50.0}
+2025-11-06 22:16:16,295 [INFO] POST /api/v1/metrics from 127.0.0.1 headers={'User-Agent': 'Werkzeug/3.1.3', 'Host': 'localhost', 'Content-Type': 'application/json', 'Content-Length': '79', 'X-Api-Key': 'super-secret-dev-key'}
+2025-11-06 22:16:16,296 [INFO] Metric received: Metric(host='test-host', cpu_usage=42.5, mem_usage=70.0, disk_usage=80.1, timestamp=datetime.datetime(2025, 11, 6, 21, 16, 16, 296024), source='onprem')
+2025-11-06 22:16:16,300 [INFO] POST /api/v1/metrics from 127.0.0.1 headers={'User-Agent': 'Werkzeug/3.1.3', 'Host': 'localhost', 'Content-Type': 'application/json', 'Content-Length': '2'}
+2025-11-06 22:16:16,300 [WARNING] Unauthorized request from 127.0.0.1
+2025-11-07 00:00:03,070 [INFO] POST /api/v1/metrics from 192.168.125.143 headers={'Host': '192.168.125.5:5000', 'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json', 'X-Api-Key': 'super-secret-dev-key', 'Content-Length': '108'}
+2025-11-07 00:00:03,071 [INFO] Metric received: Metric(host='student-vm-ubuntu22', cpu_usage=9.0, mem_usage=33.4, disk_usage=45.6, timestamp=datetime.datetime(2025, 11, 6, 23, 0, 3, 71137), source='onprem')
+2025-11-07 00:00:03,084 [INFO] 192.168.125.143 - - [07/Nov/2025 00:00:03] "[35m[1mPOST /api/v1/metrics HTTP/1.1[0m" 201 -
